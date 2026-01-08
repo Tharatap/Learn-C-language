@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../java"
+		},
+		{
+			"path": "../C#"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"stdio.h": "c",
+			"ctype.h": "c",
+			"time.h": "c"
+		}
+	}
+}
